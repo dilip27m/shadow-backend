@@ -14,7 +14,7 @@ const reportRoutes = require('./routes/reportRoutes');
 const announcementRoutes = require('./routes/announcementRoutes');
 const aiRoutes = require('./routes/aiRoutes');
 const pushRoutes = require('./routes/pushRoutes');
-const { startReminderCron } = require('./scripts/reminderCron');
+const { startReminderCron } = require('./jobs/reminderCron');
 
 const app = express();
 
